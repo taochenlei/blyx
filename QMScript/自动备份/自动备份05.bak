@@ -1,0 +1,3963 @@
+[General]
+SyntaxVersion=2
+BeginHotkey=121
+BeginHotkeyMod=0
+PauseHotkey=0
+PauseHotkeyMod=0
+StopHotkey=123
+StopHotkeyMod=0
+RunOnce=1
+EnableWindow=
+MacroID=8197c6a0-49b9-408e-9499-1c1eb10f4c08
+Description=靠右
+Enable=1
+AutoRun=0
+[Repeat]
+Type=1
+Number=1
+[SetupUI]
+Type=2
+QUI=
+[Relative]
+SetupOCXFile=
+[Comment]
+
+[Script]
+'==========以下是按键精灵录制的内容==========
+MoveTo 1692, 450
+Delay 2156
+LeftClick 1
+Delay 2
+LeftUp 1
+MoveTo 1518, 370
+Delay 1191
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 4
+LeftUp 1
+MoveTo 1688, 327
+Delay 786
+LeftDown 1
+Delay 1
+LeftClick 1
+Delay 5
+LeftUp 1
+Delay 6893
+KeyDown "D", 1
+Delay 3
+Delay 497
+KeyDown "D", 1
+Delay 2
+Delay 44
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 32
+Delay 2
+KeyDown "D", 1
+Delay 29
+Delay 4
+KeyDown "D", 1
+Delay 27
+Delay 5
+KeyDown "D", 1
+Delay 28
+Delay 4
+KeyDown "D", 1
+Delay 26
+Delay 5
+KeyDown "D", 1
+Delay 28
+Delay 2
+KeyDown "D", 1
+Delay 43
+Delay 4
+KeyDown "D", 1
+Delay 27
+Delay 2
+KeyDown "D", 1
+Delay 29
+Delay 4
+KeyDown "D", 1
+Delay 27
+Delay 3
+KeyDown "D", 1
+Delay 28
+Delay 1
+KeyDown "D", 1
+Delay 30
+Delay 3
+KeyDown "D", 1
+Delay 29
+Delay 2
+KeyDown "D", 1
+Delay 28
+Delay 4
+KeyDown "D", 1
+Delay 43
+Delay 4
+KeyDown "D", 1
+Delay 27
+Delay 3
+KeyDown "D", 1
+Delay 29
+Delay 1
+KeyDown "D", 1
+Delay 31
+Delay 4
+KeyDown "D", 1
+Delay 27
+Delay 2
+KeyDown "D", 1
+Delay 2
+KeyDown "W", 1
+Delay 45
+KeyUp "D", 1
+Delay 2
+Delay 499
+KeyDown "W", 1
+Delay 3
+Delay 43
+KeyDown "W", 1
+Delay 1
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 1
+Delay 13
+KeyDown "D", 1
+Delay 2
+Delay 6
+KeyUp "W", 1
+Delay 2
+Delay 507
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 3
+Delay 27
+KeyDown "D", 1
+Delay 1
+Delay 32
+KeyDown "D", 1
+Delay 3
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 44
+KeyDown "D", 1
+Delay 5
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 4
+Delay 26
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 31
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 19
+KeyUp "D", 1
+Delay 2
+Delay 1402
+KeyDown "D", 1
+Delay 2
+Delay 511
+KeyDown "D", 1
+Delay 4
+Delay 26
+KeyDown "D", 1
+Delay 2
+Delay 31
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 4
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 44
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 46
+KeyDown "D", 1
+Delay 1
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 27
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 45
+KeyDown "D", 1
+Delay 3
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 44
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 29
+KeyDown "D", 1
+Delay 5
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 4
+Delay 2
+KeyUp "D", 1
+Delay 145
+KeyDown "A", 1
+Delay 5
+Delay 502
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 44
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 19
+KeyUp "A", 1
+Delay 4
+MoveTo 1875, 912
+Delay 3601
+LeftDown 1
+Delay 1
+LeftClick 1
+Delay 4
+LeftUp 1
+MoveTo 1692, 450
+Delay 7020
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 4
+LeftUp 1
+MoveTo 1502, 364
+Delay 757
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 3
+LeftUp 1
+MoveTo 1665, 414
+Delay 1173
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 3
+LeftUp 1
+MoveTo 1705, 434
+Delay 5973
+KeyDown "W", 1
+Delay 4
+Delay 502
+KeyDown "W", 1
+Delay 2
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 44
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 27
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 4
+Delay 28
+KeyDown "W", 1
+Delay 1
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 44
+KeyDown "W", 1
+Delay 3
+Delay 27
+KeyDown "W", 1
+Delay 3
+Delay 31
+KeyDown "W", 1
+Delay 3
+Delay 27
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 27
+KeyDown "W", 1
+Delay 3
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 47
+Delay 31
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 27
+KeyDown "W", 1
+Delay 3
+Delay 31
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 31
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 45
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 1
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 4
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 45
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 31
+Delay 1
+KeyDown "W", 1
+Delay 30
+Delay 5
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 45
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 4
+KeyDown "W", 1
+Delay 26
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 4
+KeyDown "W", 1
+Delay 26
+Delay 1
+KeyDown "W", 1
+Delay 31
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 19
+KeyUp "W", 1
+Delay 2
+MoveTo 1883, 893
+Delay 9745
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 3
+LeftUp 1
+MoveTo 1674, 444
+Delay 6064
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 1
+LeftUp 1
+MoveTo 1538, 431
+Delay 688
+LeftDown 1
+Delay 1
+LeftDown 1
+MoveTo 1538, 432
+Delay 81
+LeftUp 1
+MoveTo 1749, 313
+Delay 566
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 3
+LeftUp 1
+Delay 6416
+KeyDown "D", 1
+Delay 3
+Delay 510
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 4
+Delay 27
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 46
+KeyDown "D", 1
+Delay 3
+Delay 27
+KeyDown "D", 1
+Delay 1
+Delay 31
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 4
+Delay 25
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 24
+KeyDown "S", 1
+Delay 2
+Delay 35
+KeyUp "D", 1
+Delay 1
+Delay 218
+KeyDown "D", 1
+Delay 3
+Delay 4
+KeyUp "S", 1
+Delay 510
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 24
+KeyDown "S", 1
+Delay 2
+Delay 80
+KeyUp "D", 1
+Delay 3
+Delay 500
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 45
+KeyDown "S", 1
+Delay 4
+Delay 27
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 1
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 43
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 28
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 28
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 15
+KeyDown "A", 1
+Delay 2
+Delay 3
+KeyUp "S", 1
+Delay 3
+Delay 506
+KeyDown "A", 1
+Delay 4
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 7
+KeyUp "A", 1
+Delay 1
+Delay 104
+KeyDown "S", 1
+Delay 2
+Delay 223
+KeyUp "S", 1
+Delay 2
+Delay 44
+KeyDown "A", 1
+Delay 2
+Delay 504
+KeyDown "A", 1
+Delay 4
+Delay 26
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 6
+Delay 27
+KeyDown "A", 1
+Delay 3
+Delay 43
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 3
+KeyUp "A", 1
+Delay 120
+KeyDown "S", 1
+Delay 3
+Delay 497
+KeyDown "S", 1
+Delay 3
+Delay 44
+KeyDown "S", 1
+Delay 3
+Delay 28
+KeyDown "S", 1
+Delay 30
+Delay 2
+KeyDown "S", 1
+Delay 29
+Delay 3
+KeyDown "S", 1
+Delay 28
+Delay 2
+KeyDown "S", 1
+Delay 26
+KeyUp "S", 1
+Delay 2
+Delay 111
+KeyDown "A", 1
+Delay 3
+Delay 183
+KeyUp "A", 1
+Delay 5
+Delay 70
+KeyDown "S", 1
+Delay 2
+Delay 268
+KeyUp "S", 1
+Delay 3
+Delay 88
+KeyDown "A", 1
+Delay 4
+Delay 402
+KeyUp "A", 1
+Delay 4
+Delay 115
+KeyDown "S", 1
+Delay 2
+Delay 510
+KeyDown "S", 1
+Delay 4
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 28
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 28
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 2
+Delay 47
+KeyDown "S", 1
+Delay 4
+Delay 26
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 1
+Delay 30
+KeyDown "S", 1
+Delay 3
+Delay 28
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 1
+Delay 30
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 1
+Delay 45
+KeyDown "S", 1
+Delay 3
+Delay 28
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 2
+Delay 27
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 1
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 43
+KeyDown "S", 1
+Delay 4
+Delay 27
+KeyDown "S", 1
+Delay 31
+Delay 4
+KeyDown "S", 1
+Delay 28
+Delay 2
+KeyDown "S", 1
+Delay 28
+Delay 3
+KeyDown "S", 1
+Delay 29
+Delay 2
+KeyDown "S", 1
+Delay 18
+KeyUp "S", 1
+Delay 2
+Delay 140
+KeyDown "A", 1
+Delay 3
+Delay 507
+KeyDown "A", 1
+Delay 2
+Delay 2
+KeyUp "A", 1
+Delay 64
+KeyDown "S", 1
+Delay 2
+Delay 260
+KeyUp "S", 1
+Delay 3
+MoveTo 1870, 928
+Delay 6745
+MouseWheel 1
+Delay 1
+MouseWheel 1
+MoveTo 1868, 908
+Delay 491
+LeftDown 1
+MoveTo 1868, 907
+Delay 56
+LeftUp 1
+Delay 3
+LeftUp 1
+MoveTo 1671, 438
+Delay 6386
+LeftDown 1
+Delay 1
+LeftClick 1
+Delay 1
+LeftUp 1
+MoveTo 1514, 421
+Delay 1078
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 3
+LeftUp 1
+MoveTo 1715, 503
+Delay 676
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 3
+LeftUp 1
+Delay 5951
+KeyDown "D", 1
+Delay 4
+Delay 504
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 31
+KeyDown "D", 1
+Delay 2
+Delay 45
+KeyDown "D", 1
+Delay 3
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 31
+KeyDown "D", 1
+Delay 3
+Delay 41
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 31
+KeyDown "D", 1
+Delay 2
+Delay 31
+KeyDown "D", 1
+Delay 4
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 26
+KeyUp "D", 1
+Delay 2
+Delay 156
+KeyDown "W", 1
+Delay 1
+Delay 514
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 4
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 4
+Delay 27
+KeyDown "W", 1
+Delay 3
+Delay 31
+KeyDown "W", 1
+Delay 3
+Delay 26
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 3
+Delay 43
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 28
+KeyDown "W", 1
+Delay 4
+Delay 29
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 44
+Delay 5
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 43
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 28
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 3
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 44
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 31
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 32
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 1
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 16
+KeyUp "W", 1
+Delay 2
+Delay 208
+KeyDown "D", 1
+Delay 2
+Delay 509
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 3
+Delay 30
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 1
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 45
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 4
+Delay 26
+KeyDown "D", 1
+Delay 3
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 31
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 45
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 4
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 4
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 31
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 4
+KeyUp "D", 1
+Delay 2
+MoveTo 1865, 905
+Delay 7126
+LeftDown 1
+Delay 2
+LeftDown 1
+MoveTo 1866, 905
+Delay 86
+LeftUp 1
+Delay 3
+LeftUp 1
+MoveTo 1684, 467
+Delay 6045
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 1
+LeftUp 1
+MoveTo 1542, 483
+Delay 1048
+LeftDown 1
+Delay 1
+LeftClick 1
+Delay 2
+LeftUp 1
+MoveTo 1719, 435
+Delay 1170
+LeftDown 1
+Delay 1
+LeftDown 1
+MoveTo 1720, 422
+Delay 139
+LeftUp 1
+Delay 3
+LeftUp 1
+Delay 6533
+KeyDown "A", 1
+Delay 3
+Delay 509
+KeyDown "A", 1
+Delay 4
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 46
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 46
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 4
+Delay 27
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 1
+Delay 46
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 17
+KeyUp "A", 1
+Delay 2
+Delay 81
+KeyDown "S", 1
+Delay 2
+Delay 505
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 4
+Delay 27
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 27
+KeyDown "S", 1
+Delay 2
+Delay 46
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 3
+Delay 28
+KeyDown "S", 1
+Delay 2
+Delay 11
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyUp "S", 1
+Delay 2
+Delay 499
+KeyDown "A", 1
+Delay 2
+Delay 46
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 1
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 10
+KeyUp "A", 1
+Delay 3
+Delay 43
+KeyDown "S", 1
+Delay 2
+Delay 502
+KeyDown "S", 1
+Delay 1
+Delay 31
+KeyDown "S", 1
+Delay 3
+Delay 27
+KeyDown "S", 1
+Delay 2
+Delay 45
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 1
+Delay 30
+KeyDown "S", 1
+Delay 1
+Delay 31
+KeyDown "S", 1
+Delay 1
+Delay 31
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 5
+Delay 26
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 45
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 1
+Delay 31
+KeyDown "S", 1
+Delay 4
+Delay 26
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 3
+Delay 26
+KeyDown "S", 1
+Delay 3
+Delay 46
+KeyDown "S", 1
+Delay 3
+Delay 29
+KeyDown "S", 1
+Delay 1
+Delay 31
+KeyDown "S", 1
+Delay 2
+Delay 28
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 3
+Delay 4
+KeyDown "A", 1
+Delay 1
+Delay 23
+KeyUp "S", 1
+Delay 2
+Delay 511
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 4
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 44
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 44
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 14
+KeyUp "A", 1
+Delay 2
+Delay 3277
+KeyDown "D", 1
+Delay 1
+Delay 507
+KeyDown "D", 1
+Delay 2
+Delay 2
+KeyDown "W", 1
+Delay 58
+KeyUp "D", 1
+Delay 2
+Delay 478
+KeyDown "D", 1
+Delay 3
+Delay 33
+KeyUp "W", 1
+Delay 2
+Delay 382
+KeyDown "W", 1
+Delay 1
+Delay 65
+KeyUp "D", 1
+Delay 3
+Delay 388
+KeyDown "D", 1
+Delay 1
+Delay 52
+KeyUp "W", 1
+Delay 3
+Delay 357
+KeyDown "W", 1
+Delay 3
+Delay 58
+KeyUp "D", 1
+Delay 1
+Delay 254
+KeyDown "D", 1
+Delay 3
+Delay 77
+KeyUp "W", 1
+Delay 3
+Delay 351
+KeyDown "W", 1
+Delay 2
+Delay 57
+KeyUp "D", 1
+Delay 1
+Delay 211
+KeyDown "D", 1
+Delay 1
+Delay 42
+KeyUp "W", 1
+Delay 1
+Delay 504
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 44
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 4
+Delay 28
+KeyDown "D", 1
+Delay 4
+Delay 27
+KeyDown "D", 1
+Delay 6
+Delay 24
+KeyDown "D", 1
+Delay 4
+Delay 26
+KeyDown "D", 1
+Delay 3
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 47
+KeyDown "D", 1
+Delay 30
+Delay 2
+KeyDown "D", 1
+Delay 29
+Delay 2
+KeyDown "D", 1
+Delay 30
+Delay 2
+KeyDown "D", 1
+Delay 28
+Delay 2
+KeyDown "D", 1
+Delay 29
+Delay 2
+KeyDown "D", 1
+Delay 30
+Delay 1
+KeyDown "D", 1
+Delay 28
+Delay 4
+KeyDown "D", 1
+Delay 44
+Delay 2
+KeyDown "D", 1
+Delay 30
+Delay 2
+KeyDown "D", 1
+Delay 29
+Delay 1
+KeyDown "D", 1
+Delay 30
+Delay 1
+KeyDown "D", 1
+Delay 29
+Delay 1
+KeyDown "D", 1
+Delay 30
+Delay 3
+KeyDown "D", 1
+Delay 27
+Delay 2
+KeyDown "D", 1
+Delay 28
+Delay 3
+KeyDown "D", 1
+Delay 46
+Delay 30
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 31
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 46
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 44
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 3
+Delay 11
+KeyUp "D", 1
+Delay 2
+Delay 74
+KeyDown "A", 1
+Delay 3
+Delay 506
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 45
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 27
+KeyDown "A", 1
+Delay 4
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 45
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 44
+KeyDown "A", 1
+Delay 2
+Delay 27
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 32
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 4
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 4
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 43
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 43
+KeyUp "A", 1
+Delay 4
+Delay 35
+KeyDown "W", 1
+Delay 2
+Delay 507
+KeyUp "W", 1
+Delay 2
+Delay 19
+KeyDown "A", 1
+Delay 3
+Delay 434
+KeyDown "W", 1
+Delay 3
+Delay 41
+KeyUp "A", 1
+Delay 2
+Delay 254
+KeyDown "A", 1
+Delay 1
+Delay 67
+KeyUp "W", 1
+Delay 2
+Delay 507
+KeyDown "A", 1
+Delay 4
+Delay 25
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 44
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 27
+KeyDown "A", 1
+Delay 3
+Delay 45
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 16
+KeyDown "W", 1
+Delay 2
+Delay 21
+KeyUp "A", 1
+Delay 2
+Delay 299
+KeyDown "A", 1
+Delay 2
+Delay 43
+KeyUp "W", 1
+Delay 1
+Delay 499
+KeyDown "A", 1
+Delay 2
+Delay 46
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 44
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 38
+KeyDown "W", 1
+Delay 2
+Delay 20
+KeyUp "A", 1
+Delay 3
+Delay 213
+KeyDown "A", 1
+Delay 4
+Delay 50
+KeyUp "W", 1
+Delay 2
+Delay 366
+KeyUp "A", 1
+Delay 1
+Delay 2998
+KeyDown "A", 1
+Delay 508
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 3
+KeyDown "A", 1
+Delay 29
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 4
+KeyDown "A", 1
+Delay 28
+Delay 3
+KeyDown "A", 1
+Delay 45
+Delay 2
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 3
+KeyDown "A", 1
+Delay 28
+Delay 4
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 3
+KeyDown "A", 1
+Delay 43
+Delay 3
+KeyDown "A", 1
+Delay 30
+Delay 30
+KeyDown "A", 1
+Delay 4
+Delay 28
+KeyDown "A", 1
+Delay 4
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 4
+Delay 44
+KeyDown "A", 1
+Delay 1
+Delay 29
+KeyDown "A", 1
+Delay 4
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 21
+KeyUp "A", 1
+Delay 3
+Delay 75
+KeyDown "W", 1
+Delay 2
+Delay 505
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 43
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 5
+Delay 42
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 32
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 1
+KeyDown "W", 1
+Delay 32
+Delay 2
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 44
+Delay 2
+KeyDown "W", 1
+Delay 31
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 20
+KeyUp "W", 1
+Delay 2
+Delay 110
+KeyDown "A", 1
+Delay 4
+Delay 503
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 26
+KeyDown "A", 1
+Delay 2
+Delay 45
+KeyDown "A", 1
+Delay 1
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 4
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 4
+Delay 26
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 47
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 4
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 45
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 27
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 46
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 44
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 4
+Delay 44
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 31
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 44
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 32
+KeyDown "A", 1
+Delay 2
+Delay 26
+KeyDown "A", 1
+Delay 3
+Delay 44
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 46
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 44
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 45
+KeyDown "A", 1
+Delay 4
+Delay 27
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 10
+KeyUp "A", 1
+Delay 2
+Delay 119
+KeyDown "S", 1
+Delay 1
+Delay 372
+KeyUp "S", 1
+Delay 2
+MoveTo 1861, 900
+Delay 5310
+LeftDown 1
+Delay 1
+LeftClick 1
+Delay 2
+LeftUp 1
+MoveTo 1681, 452
+Delay 6687
+LeftDown 1
+Delay 2
+LeftClick 1
+Delay 2
+LeftUp 1
+MoveTo 1504, 537
+Delay 924
+LeftDown 1
+LeftClick 1
+Delay 4
+LeftUp 1
+MoveTo 1707, 409
+Delay 1795
+LeftDown 1
+Delay 3
+LeftClick 1
+Delay 2
+LeftUp 1
+MoveTo 1880, 819
+Delay 10526
+LeftDown 1
+Delay 1
+LeftDown 1
+MoveTo 1880, 818
+Delay 78
+LeftUp 1
+Delay 3
+LeftUp 1
+MoveTo 1464, 949
+Delay 1390
+LeftDown 1
+Delay 1
+LeftDown 1
+MoveTo 1464, 950
+Delay 71
+LeftUp 1
+Delay 1
+LeftUp 1
+MoveTo 1868, 911
+Delay 614
+LeftDown 1
+Delay 1
+LeftDown 1
+MoveTo 1869, 910
+Delay 89
+LeftUp 1
+MoveTo 1716, 614
+Delay 897
+LeftDown 1
+MoveTo 1716, 615
+Delay 61
+LeftUp 1
+Delay 2
+LeftUp 1
+MoveTo 1684, 448
+Delay 9815
+LeftDown 1
+Delay 1
+LeftDown 1
+MoveTo 1685, 447
+Delay 95
+LeftUp 1
+Delay 4
+LeftUp 1
+MoveTo 1545, 530
+Delay 1200
+LeftClick 1
+Delay 3
+LeftUp 1
+MoveTo 1704, 506
+Delay 1825
+LeftDown 1
+Delay 3
+LeftClick 1
+Delay 3
+LeftUp 1
+Delay 8633
+KeyDown "S", 1
+Delay 4
+Delay 503
+KeyDown "S", 1
+Delay 2
+Delay 31
+KeyDown "S", 1
+Delay 4
+Delay 25
+KeyDown "S", 1
+Delay 3
+Delay 31
+KeyDown "S", 1
+Delay 3
+Delay 26
+KeyDown "S", 1
+Delay 3
+Delay 44
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 2
+Delay 29
+KeyDown "S", 1
+Delay 2
+Delay 30
+KeyDown "S", 1
+Delay 1
+Delay 5
+KeyUp "S", 1
+Delay 2
+Delay 7110
+KeyDown "A", 1
+Delay 2
+Delay 510
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 43
+KeyDown "A", 1
+Delay 1
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 1
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyUp "A", 1
+Delay 3
+Delay 109
+KeyDown "W", 1
+Delay 2
+Delay 514
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 4
+Delay 27
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 27
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 1
+Delay 46
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 4
+Delay 27
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 4
+Delay 28
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 44
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 4
+Delay 27
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 3
+Delay 43
+KeyDown "W", 1
+Delay 4
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 44
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 27
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 31
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 1
+Delay 45
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 27
+KeyDown "W", 1
+Delay 2
+Delay 32
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 3
+Delay 31
+KeyDown "W", 1
+Delay 3
+Delay 26
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 43
+KeyDown "W", 1
+Delay 4
+Delay 27
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 1
+Delay 31
+KeyDown "W", 1
+Delay 2
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 28
+KeyDown "W", 1
+Delay 3
+Delay 31
+KeyDown "W", 1
+Delay 2
+Delay 27
+KeyDown "W", 1
+Delay 3
+Delay 44
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 1
+Delay 21
+KeyUp "W", 1
+Delay 1
+MoveTo 1881, 914
+Delay 13050
+LeftDown 1
+Delay 1
+LeftClick 1
+Delay 3
+LeftUp 1
+MoveTo 1754, 608
+Delay 1845
+LeftDown 1
+MoveTo 1754, 607
+Delay 80
+LeftUp 1
+Delay 3
+LeftUp 1
+MoveTo 1689, 459
+Delay 9604
+LeftDown 1
+Delay 3
+LeftClick 1
+Delay 3
+LeftUp 1
+MoveTo 1492, 485
+Delay 1078
+LeftClick 1
+Delay 1
+LeftUp 1
+MoveTo 1716, 330
+Delay 478
+LeftDown 1
+Delay 1
+LeftClick 1
+Delay 1
+LeftUp 1
+MoveTo 1715, 335
+Delay 5825
+KeyDown "A", 1
+Delay 2
+Delay 502
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 44
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 4
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 1
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 43
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 29
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 17
+KeyUp "A", 1
+Delay 2
+Delay 110
+KeyDown "W", 1
+Delay 2
+Delay 507
+KeyDown "W", 1
+Delay 32
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 45
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 31
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 1
+KeyDown "W", 1
+Delay 30
+Delay 1
+KeyDown "W", 1
+Delay 46
+Delay 2
+KeyDown "W", 1
+Delay 27
+Delay 3
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 45
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 1
+KeyDown "W", 1
+Delay 30
+Delay 1
+KeyDown "W", 1
+Delay 31
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 4
+KeyDown "W", 1
+Delay 43
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 27
+Delay 3
+KeyDown "W", 1
+Delay 30
+Delay 1
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 44
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 24
+KeyUp "W", 1
+Delay 3
+Delay 237
+KeyDown "A", 1
+Delay 2
+Delay 502
+KeyDown "A", 1
+Delay 3
+Delay 43
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 31
+KeyDown "A", 1
+Delay 3
+Delay 27
+KeyDown "A", 1
+Delay 4
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 1
+Delay 46
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 29
+KeyDown "A", 1
+Delay 4
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 3
+Delay 28
+KeyDown "A", 1
+Delay 30
+Delay 3
+KeyDown "A", 1
+Delay 46
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 3
+KeyDown "A", 1
+Delay 29
+Delay 3
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 28
+Delay 3
+KeyDown "A", 1
+Delay 29
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 3
+KeyDown "A", 1
+Delay 30
+Delay 2
+KeyDown "A", 1
+Delay 28
+Delay 4
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 46
+Delay 2
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 4
+KeyDown "A", 1
+Delay 27
+Delay 3
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 2
+KeyDown "A", 1
+Delay 23
+KeyUp "A", 1
+Delay 2
+Delay 95
+KeyDown "W", 1
+Delay 3
+Delay 502
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 44
+KeyDown "W", 1
+Delay 1
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 30
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 2
+Delay 28
+KeyDown "W", 1
+Delay 3
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 28
+KeyDown "W", 1
+Delay 2
+Delay 45
+KeyDown "W", 1
+Delay 31
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 31
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 44
+Delay 1
+KeyDown "W", 1
+Delay 31
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 32
+Delay 2
+KeyDown "W", 1
+Delay 26
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 27
+Delay 3
+KeyDown "W", 1
+Delay 3
+KeyUp "W", 1
+Delay 4
+Delay 4602
+KeyDown "A", 1
+Delay 2
+Delay 505
+KeyDown "A", 1
+Delay 32
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 3
+KeyDown "A", 1
+Delay 44
+Delay 4
+KeyDown "A", 1
+Delay 27
+Delay 1
+KeyDown "A", 1
+Delay 31
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 2
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 3
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 28
+Delay 4
+KeyDown "A", 1
+Delay 29
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 1
+KeyDown "A", 1
+Delay 45
+Delay 3
+KeyDown "A", 1
+Delay 28
+Delay 3
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 4
+KeyDown "A", 1
+Delay 27
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 3
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 1
+KeyDown "A", 1
+Delay 44
+Delay 3
+KeyDown "A", 1
+Delay 29
+Delay 3
+KeyDown "A", 1
+Delay 27
+Delay 2
+KeyDown "A", 1
+Delay 31
+Delay 2
+KeyDown "A", 1
+Delay 27
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 3
+KeyDown "A", 1
+Delay 27
+Delay 3
+KeyDown "A", 1
+Delay 30
+Delay 2
+KeyDown "A", 1
+Delay 45
+Delay 3
+KeyDown "A", 1
+Delay 28
+Delay 4
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 30
+Delay 3
+KeyDown "A", 1
+Delay 26
+Delay 3
+KeyDown "A", 1
+Delay 30
+Delay 2
+KeyDown "A", 1
+Delay 28
+Delay 3
+KeyDown "A", 1
+Delay 29
+Delay 1
+KeyDown "A", 1
+Delay 30
+Delay 1
+KeyDown "A", 1
+Delay 45
+Delay 4
+KeyDown "A", 1
+Delay 28
+Delay 2
+KeyDown "A", 1
+Delay 29
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 3
+Delay 46
+KeyDown "A", 1
+Delay 6
+Delay 24
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 28
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 1
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 44
+KeyDown "A", 1
+Delay 3
+Delay 31
+KeyDown "A", 1
+Delay 2
+Delay 29
+KeyDown "A", 1
+Delay 2
+Delay 30
+KeyDown "A", 1
+Delay 30
+Delay 3
+KeyDown "A", 1
+Delay 16
+KeyUp "A", 1
+Delay 4
+Delay 102
+KeyDown "W", 1
+Delay 1
+Delay 501
+KeyDown "W", 1
+Delay 1
+Delay 29
+KeyDown "W", 1
+Delay 3
+Delay 45
+KeyDown "W", 1
+Delay 2
+Delay 29
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 1
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 43
+Delay 3
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 27
+Delay 3
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 26
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 44
+Delay 4
+KeyDown "W", 1
+Delay 27
+Delay 3
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 45
+Delay 1
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 27
+Delay 3
+KeyDown "W", 1
+Delay 32
+Delay 3
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 1
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 1
+KeyDown "W", 1
+Delay 46
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 26
+Delay 3
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 1
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 45
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 28
+Delay 4
+KeyDown "W", 1
+Delay 28
+Delay 1
+KeyDown "W", 1
+Delay 31
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 47
+Delay 2
+KeyDown "W", 1
+Delay 27
+Delay 3
+KeyDown "W", 1
+Delay 28
+Delay 3
+KeyDown "W", 1
+Delay 30
+Delay 3
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 27
+Delay 2
+KeyDown "W", 1
+Delay 31
+Delay 1
+KeyDown "W", 1
+Delay 30
+Delay 2
+KeyDown "W", 1
+Delay 44
+Delay 3
+KeyDown "W", 1
+Delay 29
+Delay 2
+KeyDown "W", 1
+Delay 24
+KeyUp "W", 1
+Delay 3
+Delay 118
+KeyDown "D", 1
+Delay 1
+Delay 506
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 30
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 4
+Delay 43
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 27
+KeyDown "D", 1
+Delay 4
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 45
+KeyDown "D", 1
+Delay 2
+Delay 27
+KeyDown "D", 1
+Delay 4
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 45
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 43
+KeyDown "D", 1
+Delay 4
+Delay 28
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 44
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 2
+Delay 28
+KeyDown "D", 1
+Delay 4
+Delay 27
+KeyDown "D", 1
+Delay 2
+Delay 30
+KeyDown "D", 1
+Delay 4
+Delay 26
+KeyDown "D", 1
+Delay 1
+Delay 30
+KeyDown "D", 1
+Delay 2
+Delay 31
+KeyDown "D", 1
+Delay 2
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 44
+KeyDown "D", 1
+Delay 3
+Delay 29
+KeyDown "D", 1
+Delay 4
+Delay 29
+KeyDown "D", 1
+Delay 1
+Delay 29
+KeyDown "D", 1
+Delay 3
+Delay 18
+KeyUp "D", 1
+Delay 2
+Delay 163
+KeyDown "S", 1
+Delay 2
+Delay 499
+KeyDown "S", 1
+Delay 46
+Delay 3
+KeyDown "S", 1
+Delay 29
+Delay 2
+KeyDown "S", 1
+Delay 28
+Delay 2
+KeyDown "S", 1
+Delay 30
+Delay 2
+KeyDown "S", 1
+Delay 29
+Delay 2
+KeyDown "S", 1
+Delay 30
+Delay 1
+KeyDown "S", 1
+Delay 29
+Delay 2
+KeyDown "S", 1
+Delay 31
+Delay 1
+KeyDown "S", 1
+Delay 30
+Delay 3
+KeyDown "S", 1
+Delay 44
+Delay 2
+KeyDown "S", 1
+Delay 27
+Delay 3
+KeyDown "S", 1
+Delay 29
+Delay 3
+KeyDown "S", 1
+Delay 28
+Delay 3
+KeyDown "S", 1
+Delay 30
+Delay 2
+KeyDown "S", 1
+Delay 30
+Delay 2
+KeyDown "S", 1
+Delay 30
+Delay 2
+KeyDown "S", 1
+Delay 28
+Delay 2
+KeyDown "S", 1
+Delay 30
+Delay 2
+KeyDown "S", 1
+Delay 19
+KeyUp "S", 1
+Delay 3
+MoveTo 1867, 908
+Delay 10920
+LeftDown 1
+Delay 1
+LeftClick 1
+Delay 2
+LeftUp 1
+MoveTo 1698, 659
+Delay 8395
+KeyDown "Alt", 1
+Delay 2
+Delay 170
+KeyDown "CapsLock", 1
+Delay 3
+Delay 108
+KeyUp "CapsLock", 1
+Delay 2
+Delay 20
+KeyUp "Alt", 1
+Delay 2
+'==========以上是按键精灵录制的内容==========
